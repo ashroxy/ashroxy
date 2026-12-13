@@ -1,0 +1,24 @@
+name: Update README Activity
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    name: Update Profile README
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Write latest activity into the Achievement Feed
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          COMMIT_MSG: "⚡ update achievement feed"
+          MAX_LINES: 5
