@@ -4,13 +4,8 @@
 
 <p align="center">
   <strong>Computer Science &amp; Engineering Undergraduate · Web &amp; Mobile Developer</strong><br/>
-  Amrita University
-</p>
-
-<p align="center">
-  <a href="https://github.com/ashroxy">
-    <img width="760" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+web+and+mobile+applications+with+React%2C+Flutter+and+Node.js;Focused+on+data+structures%2C+cloud+fundamentals+and+AI%2FML;Turning+fundamentals+into+production-ready+software" alt="Building web and mobile applications with React, Flutter and Node.js" />
-  </a>
+  Amrita University<br/>
+  Building web and mobile applications with React, Flutter, and Node.js
 </p>
 
 <p align="center">
@@ -35,39 +30,46 @@ I am a Computer Science and Engineering undergraduate at Amrita University with 
 
 ## Technical Skills
 
-### Languages
+**Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,dart,ts,js,html,css&theme=dark" alt="Java, Python, Dart, TypeScript, JavaScript, HTML, CSS" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=FFDD54" alt="Python" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-### Frameworks & Libraries
+**Frameworks & Libraries**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,flutter,nodejs,vite,sass&theme=dark" alt="React, Flutter, Node.js, Vite, Sass" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
 </p>
 
-### Cloud, Databases & Deployment
+**Cloud, Databases & Deployment**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,netlify,cloudflare,vercel&theme=dark" alt="Firebase, MySQL, Netlify, Cloudflare, Vercel" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Netlify-000000?style=flat-square&logo=netlify&logoColor=00C7B7" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=github,git,bash,powershell,vscode&theme=dark" alt="GitHub, Git, Bash, PowerShell, VS Code" />
-</p>
-
-## GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashroxy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF&border_radius=10" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashroxy&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="68%" src="https://streak-stats.demolab.com/?user=ashroxy&hide_border=true&background=0D1117&ring=58A6FF&fire=F59E0B&currStreakLabel=58A6FF&sideLabels=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashroxy&theme=github_dark" alt="Profile details" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
 </p>
 
 ## Contribution Activity
@@ -86,12 +88,6 @@ I am a Computer Science and Engineering undergraduate at Amrita University with 
 *No recent activity to display yet.*
 <!--END_SECTION:activity-->
 
-## Contact
-
-<p>
-  <a href="mailto:mailme2ash008@gmail.com"><img src="https://img.shields.io/badge/Email-mailme2ash008%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ashroxy"><img src="https://img.shields.io/badge/GitHub-%40ashroxy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/ashwin.hq"><img src="https://img.shields.io/badge/Instagram-%40ashwin.hq-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<p align="center">
+  Thank you for visiting my profile.
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0B1226&height=90&section=footer" alt="" />
