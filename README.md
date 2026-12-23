@@ -6,7 +6,7 @@
 
 <div align="center">
 <h1>Hi, I'm Ashwin 👋</h1>
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&pause=1000&color=2563EB&center=true&width=640&lines=Crafting%20logic%20into%20life%20through%20code;CSE%20%40%20Amrita%20Vishwa%20Vidyapeetham;Exploring%20the%20edges%20of%20AI%2C%20systems%20%26%20innovation;TypeScript%20%C2%B7%207%20public%20repos" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&pause=1000&color=2563EB&center=true&width=640&lines=Crafting%20logic%20into%20life%20through%20code;CSE%20%40%20Amrita%20Vishwa%20Vidyapeetham;Exploring%20the%20edges%20of%20AI%2C%20systems%20%26%20innovation;TypeScript%20%C2%B7%205%20public%20repos" alt="Typing introduction" />
 <p>
   <a href="https://github.com/ashroxy"><img src="https://img.shields.io/github/followers/ashroxy?label=Followers&color=2563EB&style=flat-square&logo=github" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=ashroxy&label=Profile%20views&color=0F766E&style=flat-square" alt="Profile views" />
@@ -128,6 +128,7 @@ GITHUB_TOKEN=$(gh auth token) python3 scripts/update_readme.py --check  # dry ru
 
 **Evolution log** (this README's own history, auto-generated):
 
+- `2026-12-23 · ⚡ auto-evolve profile README`
 - `2026-12-23 · Create update-readme.yml`
 - `2026-12-23 · Create snake.yml`
 - `2026-12-23 · Add files via upload`
