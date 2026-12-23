@@ -128,11 +128,9 @@ GITHUB_TOKEN=$(gh auth token) python3 scripts/update_readme.py --check  # dry ru
 
 **Evolution log** (this README's own history, auto-generated):
 
-- `2026-12-23 · 🔬 Layout-engine audit: zero overlap/clipping, atomic writes, CI verification gates`
-- `2026-12-23 · ⚡ auto-evolve profile README`
-- `2026-12-23 · 🎨 Design-system edition: layered cards, charts, no flat gradients`
-- `2026-12-23 · ⚡ auto-evolve profile README`
-- `2026-12-23 · ⚡ auto-evolve profile README`
+- `2026-12-23 · Create update-readme.yml`
+- `2026-12-23 · Create snake.yml`
+- `2026-12-23 · Add files via upload`
 
 </details>
 
