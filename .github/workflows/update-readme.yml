@@ -1,0 +1,63 @@
+name: Update README Activity
+
+# The profile README is a generated artifact: this workflow rebuilds it
+# from live GitHub data every 3 hours and commits only when data changed.
+# Editable inputs: profile.json + scripts/template.md (never README.md).
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile.json"
+      - "scripts/update_readme.py"
+      - "scripts/template.md"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Update Profile README
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history feeds the generated evolution log
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate README + SVG cards from live data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_readme.py
+
+      - name: Verification gates — layout tests + SVG bounds/overlap check
+        run: |
+          python3 -m unittest discover -s scripts -p "test_*.py" -v
+          python3 scripts/check_svg.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md assets/; then
+            echo "No changes — README is already up to date."
+            exit 0
+          fi
+          # Attribute auto-evolve commits to the profile owner, not a bot,
+          # so the bot never appears as a contributor on this repo.
+          git config user.name "ashroxy"
+          git config user.email "260001286+ashroxy@users.noreply.github.com"
+          git add -A -- README.md assets/
+          git commit -m "⚡ auto-evolve profile README"
+          git push
