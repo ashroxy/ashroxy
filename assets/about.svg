@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/><stop offset="55%" stop-color="#10233F"/><stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity=".32"/><stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity=".45"/><stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity=".10"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000000" flood-opacity=".45"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="760" height="434" rx="16" fill="url(#bg)"/>
+  <ellipse cx="668.8" cy="-30" rx="270" ry="170" fill="url(#glowA)" filter="url(#blur)"/>
+  <ellipse cx="38.0" cy="454" rx="280" ry="150" fill="url(#glowB)" filter="url(#blur)"/>
+  <rect width="760" height="434" rx="16" fill="url(#dots)"/>
+  <rect x="1" y="1" width="758" height="432" rx="15" fill="none" stroke="#2563EB" stroke-opacity=".5"/>
+<rect x="0" y="16" width="5" height="402" rx="2.5" fill="url(#bg)"/>
+<text x="34" y="66" fill="#E6EDF3" font-size="24" font-weight="800">Crafting logic into life through code</text>
+<text x="34" y="98" fill="#34D399" font-size="15">CSE @ Amrita Vishwa Vidyapeetham</text>
+<text x="34" y="124" fill="#9FB3D1" font-size="14">Exploring the edges of AI, systems &amp; innovation</text>
+<rect x="34" y="142" width="5" height="10" rx="2.5" fill="#34D399"/><text x="48" y="150" fill="#34D399" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">CURRENTLY BUILDING</text>
+<g><rect x="34" y="162" width="82" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="49" cy="176" r="4.5" fill="#3178C6"/><text x="82" y="180" fill="#E6EDF3" font-size="13" text-anchor="middle">zenv</text></g>
+<g><rect x="126" y="162" width="203" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="141" cy="176" r="4.5" fill="#3178C6"/><text x="235" y="180" fill="#E6EDF3" font-size="13" text-anchor="middle">secret-santa-sorted</text></g>
+<rect x="34" y="216" width="5" height="10" rx="2.5" fill="#34D399"/><text x="48" y="224" fill="#34D399" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">CURRENTLY LEARNING</text>
+<g><rect x="34" y="236" width="260" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><text x="164" y="254" fill="#E6EDF3" font-size="13" text-anchor="middle">Data Structures &amp; Algorithms</text></g>
+<g><rect x="304" y="236" width="179" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><text x="393" y="254" fill="#E6EDF3" font-size="13" text-anchor="middle">Cloud Fundamentals</text></g>
+<g><rect x="493" y="236" width="90" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><text x="538" y="254" fill="#E6EDF3" font-size="13" text-anchor="middle">AI / ML</text></g>
+<rect x="34" y="290" width="5" height="10" rx="2.5" fill="#34D399"/><text x="48" y="298" fill="#34D399" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">ASK ME ABOUT</text>
+<g><rect x="34" y="310" width="139" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="49" cy="324" r="4.5" fill="#FF9900"/><text x="110" y="328" fill="#E6EDF3" font-size="13" text-anchor="middle">AWS Amplify</text></g>
+<g><rect x="183" y="310" width="106" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="198" cy="324" r="4.5" fill="#FF9900"/><text x="243" y="328" fill="#E6EDF3" font-size="13" text-anchor="middle">AWS SAM</text></g>
+<g><rect x="299" y="310" width="106" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="314" cy="324" r="4.5" fill="#C9D6E8" stroke="#232F3E" stroke-width="1.5"/><text x="359" y="328" fill="#E6EDF3" font-size="13" text-anchor="middle">AWS SDK</text></g>
+<g><rect x="416" y="310" width="123" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="430" cy="324" r="4.5" fill="#17AD97"/><text x="484" y="328" fill="#E6EDF3" font-size="13" text-anchor="middle">Capacitor</text></g>
+<g><rect x="548" y="310" width="106" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="563" cy="324" r="4.5" fill="#C9D6E8" stroke="#000000" stroke-width="1.5"/><text x="608" y="328" fill="#E6EDF3" font-size="13" text-anchor="middle">Express</text></g>
+<g><rect x="34" y="346" width="90" height="28" rx="14" fill="#FFFFFF12" stroke="#FFFFFF2E"/><circle cx="49" cy="360" r="4.5" fill="#C9D6E8" stroke="#20232A" stroke-width="1.5"/><text x="86" y="364" fill="#E6EDF3" font-size="13" text-anchor="middle">React</text></g>
+<line x1="34" y1="374" x2="726" y2="374" stroke="#FFFFFF1F"/>
+<text x="34" y="402" fill="#9FB3D1" font-family="monospace" font-size="13">4 original repos  ·  2,150 commits  ·  319 days on GitHub</text></svg>

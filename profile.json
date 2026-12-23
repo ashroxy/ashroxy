@@ -1,0 +1,40 @@
+{
+  "username": "ashroxy",
+  "tagline_fallback": "Crafting logic into life through code.",
+  "learning": [
+    "Data Structures & Algorithms",
+    "Cloud Fundamentals",
+    "AI / ML"
+  ],
+  "goals": [
+    "Ship meaningful, production-ready projects",
+    "Master core algorithms",
+    "Build with privacy-first design"
+  ],
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ashwin.hq",
+      "color": "E4405F",
+      "logo": "instagram"
+    }
+  ],
+  "scratch_repos": ["demo", "test", "untitled", "temp"],
+  "palette": {
+    "primary": "2563EB",
+    "accent": "0F766E",
+    "accent2": "34D399",
+    "bg": "0B1220",
+    "ink": "E6EDF3"
+  },
+  "quotes": [
+    "Crafting logic into life through code.",
+    "The best code is the code that never has to trust the server.",
+    "Ship small. Learn fast. Break nothing in production.",
+    "Privacy is not a feature — it is the architecture.",
+    "Data structures first. Frameworks second.",
+    "Make it work, make it right, make it fast.",
+    "Every commit is a hypothesis. Every test is evidence.",
+    "Zero trust, zero storage, zero excuses."
+  ]
+}

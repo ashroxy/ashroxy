@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img">
+  <defs><linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#2563EB"/>
+  </linearGradient></defs>
+  <path d="M0,86 C200,38 420,112 620,64 C760,32 900,72 1000,52 L1000,130 L0,130 Z" fill="#0F766E" fill-opacity=".35"/>
+  <path d="M0,72 C180,26 360,104 540,58 C680,24 860,66 1000,40 L1000,130 L0,130 Z" fill="url(#wave)"/>
+  <circle cx="140" cy="58" r="3" fill="#FFFFFF" fill-opacity=".8"/><circle cx="860" cy="46" r="2.5" fill="#FFFFFF" fill-opacity=".7"/><circle cx="620" cy="36" r="2" fill="#FFFFFF" fill-opacity=".6"/>
+  <text x="500" y="64" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="middle">Thanks for stopping by — see you in the next commit.</text>
+</svg>
