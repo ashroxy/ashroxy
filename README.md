@@ -130,9 +130,9 @@ GITHUB_TOKEN=$(gh auth token) python3 scripts/update_readme.py --check  # dry ru
 
 - `2026-12-24 · ⚡ auto-evolve profile README`
 - `2026-12-24 · ⚡ auto-evolve profile README`
+- `2026-12-24 · ⚡ auto-evolve profile README`
 - `2026-12-23 · ⚡ auto-evolve profile README`
 - `2026-12-23 · ⚡ auto-evolve profile README`
-- `2026-12-23 · Create update-readme.yml`
 
 </details>
 
