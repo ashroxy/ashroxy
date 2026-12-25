@@ -31,7 +31,7 @@
       <text x="48" y="66" fill="#E6EDF3" font-size="17" font-weight="700">zenv</text>
       <g><rect x="660" y="48" width="66" height="22" rx="11" fill="#34D399" filter="url(#soft)"/><text x="693" y="63" fill="#06281B" font-size="11" font-weight="800" text-anchor="middle">TOP 1</text></g>
       <text x="48" y="92" fill="#C9D6E8" font-size="13">Airgapped, zero-storage password manager for Android and Web that calculates cre…</text>
-      <text x="48" y="116" fill="#9FB3D1" font-size="12.5">TypeScript · ★ 1 · forks 1 · 18 open issues · pushed 2m ago</text>
+      <text x="48" y="116" fill="#9FB3D1" font-size="12.5">TypeScript · ★ 1 · forks 1 · 9 open issues · pushed 8h ago</text>
 
       <g filter="url(#soft)">
         <rect x="26" y="150" width="708" height="104" rx="12" fill="#FFFFFF08" stroke="#FFFFFF1F"/>
@@ -40,4 +40,4 @@
       <text x="48" y="182" fill="#E6EDF3" font-size="17" font-weight="700">secret-santa-sorted</text>
       <g><rect x="660" y="164" width="66" height="22" rx="11" fill="#34D399" filter="url(#soft)"/><text x="693" y="179" fill="#06281B" font-size="11" font-weight="800" text-anchor="middle">TOP 2</text></g>
       <text x="48" y="208" fill="#C9D6E8" font-size="13">Server-zero-knowledge blind Secret Santa gift exchange with Web Crypto, ECDSA co…</text>
-      <text x="48" y="232" fill="#9FB3D1" font-size="12.5">TypeScript · ★ 1 · forks 0 · 0 open issues · pushed 5d ago</text></svg>
+      <text x="48" y="232" fill="#9FB3D1" font-size="12.5">TypeScript · ★ 1 · forks 0 · 0 open issues · pushed 6d ago</text></svg>
