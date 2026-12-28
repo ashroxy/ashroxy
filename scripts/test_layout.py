@@ -85,6 +85,28 @@ class TestCards(unittest.TestCase):
             if el.tag.endswith("rect") and float(el.get("y", 0)) >= 156:
                 self.assertLessEqual(float(el.get("y")) + float(el.get("height")), float(root.get("height")))
 
+    def test_heatmap_month_labels_never_overlap_across_year_boundary(self):
+        # Reproduce the late-December rolling window where Dec 28 (Sun) and Jan 4 (Sun)
+        # sit in adjacent columns; check_svg previously failed with "'Dec' x 'Jan'".
+        start = datetime(2025, 12, 28, tzinfo=timezone.utc).date()
+        days = [(str(start + timedelta(days=i)), i % 5) for i in range(366)]
+        svg = gen.render_heatmap_svg({"total": 123, "days": days})
+        root = parse(svg)
+        labels = sorted(
+            (float(el.get("x")), "".join(el.itertext()).strip())
+            for el in root.iter()
+            if el.tag.endswith("text") and float(el.get("y", 0)) == 44.0
+        )
+        self.assertEqual(labels[0][1], "Jan")
+        for (x1, t1), (x2, _) in zip(labels, labels[1:]):
+            self.assertGreater(x2 - (x1 + gen._est_width(t1, 11)), 0)
+        # Legend "Less" label must end before the first legend swatch starts.
+        less_x = next(float(el.get("x")) for el in root.iter()
+                      if el.tag.endswith("text") and "".join(el.itertext()).strip() == "Less")
+        first_swatch_x = min(float(el.get("x")) for el in root.iter()
+                             if el.tag.endswith("rect") and float(el.get("y", 0)) == 156.0)
+        self.assertLess(less_x + gen._est_width("Less", 11), first_swatch_x)
+
     def test_pulse_long_repo_name_fits(self):
         user = {"followers": 8, "public_repos": 7, "created_at": "2026-02-07T04:20:55Z"}
         repos = [{"name": "a-very-long-repository-name", "stargazers_count": 3,

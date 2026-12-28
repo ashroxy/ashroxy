@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.env*
+.DS_Store
+Thumbs.db
+*.zip
+*.tar*
+*.7z
+.agents/
+.gemini/
+.claude/
+.stitch/
+.planning/

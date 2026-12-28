@@ -885,26 +885,36 @@ def render_heatmap_svg(contrib: dict) -> str:
     def color(n: int) -> str:
         return "#161B22" if n == 0 else "#0E4429" if n <= 2 else "#006D32" if n <= 5 else "#26A641" if n <= 9 else "#39D353"
 
-    rects, months, last_month = [], [], None
+    rects, raw_months, last_month = [], [], None
     for ci, week in enumerate(cols):
         if 0 in week and week[0][0].month != last_month:
-            months.append(f'<text x="{x0 + ci * pitch}" y="44" fill="#9fb3d1" font-size="11">{week[0][0].strftime("%b")}</text>')
+            raw_months.append((ci, week[0][0].strftime("%b")))
             last_month = week[0][0].month
         for row, (day, count) in week.items():
             rects.append(f'<rect x="{x0 + ci * pitch}" y="{y0 + row * pitch}" width="{cell}" height="{cell}" rx="2" fill="{color(count)}"><title>{day} · {count} contribution(s)</title></rect>')
+    # Drop a leading partial-month stub when the next month is too close,
+    # and enforce spacing so labels never overlap under check_svg.py.
+    if len(raw_months) >= 2 and (raw_months[1][0] - raw_months[0][0]) * pitch < _est_width(raw_months[0][1], 11) + 6:
+        raw_months.pop(0)
+    months, min_x = [], -1e9
+    for ci, label in raw_months:
+        lx = x0 + ci * pitch
+        if lx >= min_x:
+            months.append(f'<text x="{lx}" y="44" fill="#9fb3d1" font-size="11">{label}</text>')
+            min_x = lx + _est_width(label, 11) + 6
     # Legend lives BELOW the grid (grid rows end at y0 + 6*pitch + cell = 140),
     # never on top of cells.
     legend = "".join(
-        f'<rect x="{560 + i * 13}" y="156" width="10" height="10" rx="2" fill="{color(n)}"/>'
+        f'<rect x="{620 + i * 13}" y="156" width="10" height="10" rx="2" fill="{color(n)}"/>'
         for i, n in enumerate([0, 1, 3, 6, 10]))
     return _svg(f"""
   <rect width="760" height="172" rx="16" fill="{BG}"/>
   <text x="34" y="28" fill="#ffffff" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">{contrib['total']:,} CONTRIBUTIONS · LAST YEAR</text>
   {''.join(months)}
   {''.join(rects)}
-  <text x="560" y="165" fill="#9fb3d1" font-size="11">Less</text>
+  <text x="586" y="165" fill="#9fb3d1" font-size="11">Less</text>
   {legend}
-  <text x="632" y="165" fill="#9fb3d1" font-size="11">More</text>
+  <text x="688" y="165" fill="#9fb3d1" font-size="11">More</text>
 """, 760, 172)
 
 
