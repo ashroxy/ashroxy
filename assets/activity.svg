@@ -28,19 +28,19 @@
       <circle cx="41" cy="48" r="10" fill="none" stroke="#34D399" stroke-opacity=".35" stroke-width="1.5"/>
       <circle cx="41" cy="48" r="6" fill="#34D399"/>
       <text x="60" y="53" fill="#E6EDF3" font-size="14.5">Pushed to ashroxy/zenv</text>
-      <text x="726" y="53" fill="#9FB3D1" font-size="13" text-anchor="end">1d ago</text>
+      <text x="726" y="53" fill="#9FB3D1" font-size="13" text-anchor="end">6h ago</text>
 
-      <circle cx="41" cy="94" r="10" fill="none" stroke="#79C0FF" stroke-opacity=".35" stroke-width="1.5"/>
-      <circle cx="41" cy="94" r="6" fill="#79C0FF"/>
-      <text x="60" y="99" fill="#E6EDF3" font-size="14.5">Commented in ashroxy/zenv</text>
-      <text x="726" y="99" fill="#9FB3D1" font-size="13" text-anchor="end">1d ago</text>
+      <circle cx="41" cy="94" r="10" fill="none" stroke="#BC8CFF" stroke-opacity=".35" stroke-width="1.5"/>
+      <circle cx="41" cy="94" r="6" fill="#BC8CFF"/>
+      <text x="60" y="99" fill="#E6EDF3" font-size="14.5">Updated an issue in ashroxy/zenv</text>
+      <text x="726" y="99" fill="#9FB3D1" font-size="13" text-anchor="end">2h ago</text>
 
-      <circle cx="41" cy="140" r="10" fill="none" stroke="#BC8CFF" stroke-opacity=".35" stroke-width="1.5"/>
-      <circle cx="41" cy="140" r="6" fill="#BC8CFF"/>
-      <text x="60" y="145" fill="#E6EDF3" font-size="14.5">Updated an issue in ashroxy/zenv</text>
-      <text x="726" y="145" fill="#9FB3D1" font-size="13" text-anchor="end">1d ago</text>
+      <circle cx="41" cy="140" r="10" fill="none" stroke="#79C0FF" stroke-opacity=".35" stroke-width="1.5"/>
+      <circle cx="41" cy="140" r="6" fill="#79C0FF"/>
+      <text x="60" y="145" fill="#E6EDF3" font-size="14.5">Commented in ashroxy/zenv</text>
+      <text x="726" y="145" fill="#9FB3D1" font-size="13" text-anchor="end">2h ago</text>
 
       <circle cx="41" cy="186" r="10" fill="none" stroke="#A371F7" stroke-opacity=".35" stroke-width="1.5"/>
       <circle cx="41" cy="186" r="6" fill="#A371F7"/>
       <text x="60" y="191" fill="#E6EDF3" font-size="14.5">Opened a pull request in ashroxy/zenv</text>
-      <text x="726" y="191" fill="#9FB3D1" font-size="13" text-anchor="end">2d ago</text></svg>
+      <text x="726" y="191" fill="#9FB3D1" font-size="13" text-anchor="end">2h ago</text></svg>
