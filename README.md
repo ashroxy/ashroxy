@@ -129,10 +129,10 @@ GITHUB_TOKEN=$(gh auth token) python3 scripts/update_readme.py --check  # dry ru
 **Evolution log** (this README's own history, auto-generated):
 
 - `2027-01-01 · ⚡ auto-evolve profile README`
+- `2027-01-01 · ⚡ auto-evolve profile README`
 - `2026-12-31 · ⚡ auto-evolve profile README`
 - `2026-12-31 · ⚡ auto-evolve profile README`
 - `2026-12-31 · ⚡ auto-evolve profile README`
-- `2026-12-30 · ⚡ auto-evolve profile README`
 
 </details>
 
